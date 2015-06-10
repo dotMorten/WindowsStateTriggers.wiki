@@ -19,14 +19,13 @@ Full sample for the above screen recording:
 <Grid>
 
 	<VisualStateManager.VisualStateGroups>
-
 		<VisualStateGroup >
 			<VisualState x:Name="validEmail">
 				<VisualState.StateTriggers>
-					<triggers:RegexStateTrigger Value="{x:Bind emailTextBox.Text, Mode=OneWay}"
+					<triggers:RegexStateTrigger 
+						Value="{x:Bind emailTextBox.Text, Mode=OneWay}"
 						Expression="^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,4}$"
-						Options="IgnoreCase"
-												/>
+						Options="IgnoreCase" />
 				</VisualState.StateTriggers>
 				<VisualState.Setters>
 					<Setter Target="emailStatus.Text" Value="This is a valid email" />
